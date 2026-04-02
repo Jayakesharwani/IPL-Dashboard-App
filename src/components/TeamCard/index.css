@@ -1,0 +1,26 @@
+/* Write your CSS here */
+.match-card-container {
+  height: 180px;
+  width: 500px;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  background-color: #ffffff33;
+  display: flex;
+  padding-left: 20px;
+  padding: 36px;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 30px;
+  }
+.team-card-image {
+  min-width: 100px;
+  height: 130px;
+  margin-right: 20px;
+}
+.team-name {
+  color: white;
+  font-family: Bree Serif;
+  font-size: 32px;
+  text-align: center;
+  text-decoration: none;
+}

@@ -1,0 +1,49 @@
+/* Write your CSS here */
+.latest-match-container {
+  width: 100%;
+  height: 280px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  background-color: #0f172a;
+  font-family: Bree Serif;
+  color: white;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 30px;
+}
+.latest-team-name {
+  font-size: 22px;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.venue-result {
+  font-size: 16px;
+
+  text-decoration: none;
+  font-weight: 100;
+}
+
+.date {
+  font-size: 18px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.middle-logo {
+  width: 260px;
+  height: 220px;
+  margin-left: 30px;
+  margin-right: 150px;
+}
+
+.text {
+  font-size: 12px;
+  font-weight: 100;
+  margin: 0;
+  text-align: right;
+}
+.text-right {
+  text-align: right;
+}
